@@ -85,7 +85,7 @@ Where:
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+https://github.com/talesh06/Marks_Hours/blob/main/MarksHours.ipynb
 ```
 
 **2. Install dependencies**
