@@ -97,7 +97,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn openpyxl
 **3. Run Jupyter Notebook**
 
 ```bash
-jupyter notebook MarksHours.ipynb
+Python
 ```
 **4. DataSet**
 
